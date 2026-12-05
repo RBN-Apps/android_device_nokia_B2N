@@ -47,3 +47,10 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Inherit from the proprietary version
 include vendor/nokia/B2N/BoardConfigVendor.mk
+
+# Keep firmware out of the A/B OTA unless explicitly requested
+# (B2N_OTA_INCLUDE_FIRMWARE=true), so a first install never writes
+# xbl/abl/tz/modem/... on the target slot.
+ifneq ($(B2N_OTA_INCLUDE_FIRMWARE),true)
+AB_OTA_PARTITIONS := $(filter boot odm product system system_ext vendor,$(AB_OTA_PARTITIONS))
+endif
