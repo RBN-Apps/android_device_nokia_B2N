@@ -8,6 +8,10 @@ bluetooth.device.default_name=Nokia 7 plus
 persist.vendor.camera.isp.turbo=1
 persist.camera.ffcolor=ffc891
 
+# Expose the telephoto (camera 2) and the logical dual camera (3) from mm-camera;
+# without this sort_camera_info() hides every aux sensor
+persist.vendor.camera.expose.aux=1
+
 # Fingerprint
 ro.hardware.fingerprint=gxfp3208_b2n
 
