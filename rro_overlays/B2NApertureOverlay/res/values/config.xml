@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Camera 2 is the 2x telephoto (s5k3m3sm), camera 3 the logical main+tele camera,
+         which Aperture already skips (config_ignoreLogicalAuxCameras). -->
+    <bool name="config_enableAuxCameras">true</bool>
+</resources>
