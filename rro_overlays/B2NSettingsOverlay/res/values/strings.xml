@@ -4,7 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- crDroid shows this label for every build not signed with the official crDroid key -->
+    <!-- crDroid shows this label for every build not signed with the official crDroid key.
+         Per-locale copies mirror the translations in packages/apps/crDroidSettings. -->
     <string name="build_maintainer_unofficial">RBN-Apps (unofficial)</string>
     <string name="build_maintainer_summary" translatable="false">RBN-Apps</string>
 </resources>
