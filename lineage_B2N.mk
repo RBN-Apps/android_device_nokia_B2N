@@ -12,6 +12,9 @@ PRODUCT_MANUFACTURER := HMD Global
 PRODUCT_MODEL := Nokia 7 plus
 PRODUCT_NAME := lineage_B2N
 
+# LineageOS forces ro.debuggable=0 on userdebug since 2025-11; keep real userdebug builds
+PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG := false
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="Onyx_00WW-user 10 QKQ1.190828.002 00WW_4_16B release-keys" \
     BuildFingerprint=Nokia/Onyx_00WW/B2N_sprout:10/QKQ1.190828.002/00WW_4_16B:user/release-keys \
